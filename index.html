@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="profile-container">
+            <img src="images/profile-image.jpg" alt="Profile Picture" class="profile-image">
+        </div>
+        <div class="intro">
+            <h1>Hi, It's DEADLY XD</h1>
+            <h2 id="dynamic-title">I'm a Script Writer</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla interdum est.</p>
+            <a href="#contact" class="hire-button">Hire Me</a>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="services">
+            <h3>Services</h3>
+            <p>Offering a range of services including script writing and web development.</p>
+        </section>
+
+        <section id="skills">
+            <h3>Skills</h3>
+            <ul>
+                <li>Script Writing</li>
+                <li>Web Development</li>
+                <li>Content Creation</li>
+                <li>SEO Optimization</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h3>Education</h3>
+            <p>Bachelor's Degree in Creative Writing and Web Development.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 It's DEADLY XD</p>
+    </footer>
+   
+    <script>
+        const titles = ["I'm a Script Writer", "I'm a Web Developer"];
+        let index = 0;
+
+        setInterval(() => {
+            index = (index + 1) % titles.length; // Cycle through titles
+            document.getElementById('dynamic-title').innerText = titles[index];
+        }, 3000); // Change every 3 seconds
+    </script>
+</body>
+</html>
